@@ -61,3 +61,6 @@
 .neo .case-author p{font-size:12px}
 .neo .case-author b{font-size:14px}
 }
+.neo .cover .intro{margin-bottom:3.5%}
+.neo .duration{display:block;color:var(--ink);font-size:clamp(25px,2.65cqw,42px);line-height:1.15;letter-spacing:-.04em;font-weight:700;margin-bottom:10px}
+@media(max-width:760px){.neo .cover .intro{margin-bottom:7%}.neo .duration{margin-bottom:7px}}
