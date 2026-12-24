@@ -48,3 +48,16 @@
 .neo .mobiles a{width:31.33%}
 .neo .stage{border-radius:14px}
 }
+.neo .cover{border-radius:0}
+.neo .case-author{margin:0;padding:22px 5%;background:#0b3570;border-radius:0 0 26px 26px;gap:24px;align-items:center}
+.neo .case-author__avatar{width:58px;height:58px;border-radius:50%}
+.neo .case-author p{font-size:14px;line-height:1.45;color:#edf3fa}
+.neo .case-author b{font-size:16px;margin-bottom:4px}
+.neo .case-author__label{white-space:nowrap}
+@media(max-width:760px){
+.neo .case-author{padding:18px 6% 22px;flex-direction:column;align-items:flex-start;gap:10px;border-radius:0 0 18px 18px}
+.neo .case-author__person{display:flex;flex-direction:row;gap:12px;align-items:center}
+.neo .case-author__avatar{width:50px;height:50px}
+.neo .case-author p{font-size:12px}
+.neo .case-author b{font-size:14px}
+}
